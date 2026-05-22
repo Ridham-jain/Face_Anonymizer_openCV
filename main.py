@@ -61,7 +61,7 @@ mp_face_detection = mp.solutions.face_detection
 with mp_face_detection.FaceDetection(model_selection=0, min_detection_confidence=0.5) as face_detection:
     if args.mode in ['image']:
         if not args.filePath:
-            args.filePath = get_file_path([("Video files", "*.mp4 *.avi *.mov *.mkv")])
+            args.filePath = get_file_path([("Image files", "*.jpg *.jpeg *.png *.bmp")])
         img = cv2.imread(args.filePath)
 
         img = process_img(img,face_detection)

@@ -76,3 +76,10 @@ pip install opencv-python mediapipe
 
 - If you do not provide a file path for image or video mode, a file dialog will prompt you to select a file.
 - Press `q` to quit webcam mode.
+
+## sample images
+- input 
+![alt text](demo/testimg.png)
+
+- output 
+![alt text](demo/image.png)
